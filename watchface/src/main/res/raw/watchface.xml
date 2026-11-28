@@ -52,7 +52,7 @@
     <PartText x="315" y="116" width="80" height="34">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
-          <Template>%.1f<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
+          <Template>%.2f<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
         </Font>
       </Text>
     </PartText>
@@ -63,6 +63,31 @@
         </Font>
       </Text>
     </PartText>
+
+    <ComplicationSlot slotId="0" name="marea" displayName="@string/slot_marea" supportedTypes="SHORT_TEXT" x="125" y="190" width="200" height="86">
+      <DefaultProviderPolicy
+          primaryProvider="it.mareggio/it.mareggio.MareaComplicationService"
+          primaryProviderType="SHORT_TEXT"
+          defaultSystemProvider="WATCH_BATTERY"
+          defaultSystemProviderType="SHORT_TEXT" />
+      <BoundingBox x="0" y="0" width="200" height="86" />
+      <Complication type="SHORT_TEXT">
+        <PartText x="0" y="0" width="200" height="26">
+          <Text align="CENTER">
+            <Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+            </Font>
+          </Text>
+        </PartText>
+        <PartText x="0" y="26" width="200" height="60">
+          <Text align="CENTER">
+            <Font family="SYNC_TO_DEVICE" size="44" color="#ffffb703">
+              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+            </Font>
+          </Text>
+        </PartText>
+      </Complication>
+    </ComplicationSlot>
 
   </Scene>
 </WatchFace>
