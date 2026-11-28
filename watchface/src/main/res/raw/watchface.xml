@@ -11,11 +11,13 @@
       </Ellipse>
     </PartDraw>
 
-    <DigitalClock x="0" y="40" width="450" height="40">
-      <TimeText x="0" y="0" width="450" height="40" format="EEE d MMM" align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0" />
-      </TimeText>
-    </DigitalClock>
+    <PartText x="0" y="40" width="450" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
+          <Template>%s %d %s<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /><Parameter expression="[MONTH_S]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
 
     <DigitalClock x="0" y="84" width="450" height="76">
       <TimeText x="0" y="0" width="450" height="76" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
