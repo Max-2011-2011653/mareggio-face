@@ -64,24 +64,24 @@
       </Text>
     </PartText>
 
-    <ComplicationSlot slotId="0" name="marea" displayName="@string/slot_marea" supportedTypes="SHORT_TEXT" x="125" y="207" width="200" height="86">
+    <ComplicationSlot slotId="0" name="marea" displayName="@string/slot_marea" supportedTypes="SHORT_TEXT" x="125" y="228" width="200" height="72">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.MareaComplicationService"
           primaryProviderType="SHORT_TEXT"
           defaultSystemProvider="WATCH_BATTERY"
           defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="200" height="86" />
+      <BoundingBox x="0" y="0" width="200" height="72" />
       <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="200" height="26">
+        <PartText x="0" y="0" width="200" height="22">
           <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+            <Font family="SYNC_TO_DEVICE" size="16" color="#ff8fb3c2">
               <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
             </Font>
           </Text>
         </PartText>
-        <PartText x="0" y="26" width="200" height="60">
+        <PartText x="0" y="22" width="200" height="50">
           <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="44" color="#ffffb703">
+            <Font family="SYNC_TO_DEVICE" size="38" color="#ffffb703">
               <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
             </Font>
           </Text>
@@ -89,7 +89,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="1" name="meteo" displayName="@string/slot_meteo" supportedTypes="SHORT_TEXT" x="35" y="150" width="100" height="54">
+    <ComplicationSlot slotId="1" name="meteo" displayName="@string/slot_meteo" supportedTypes="SHORT_TEXT" x="35" y="172" width="100" height="54">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.MeteoService"
           primaryProviderType="SHORT_TEXT"
@@ -114,7 +114,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="2" name="sole" displayName="@string/slot_sole" supportedTypes="SHORT_TEXT" x="130" y="150" width="100" height="54">
+    <ComplicationSlot slotId="2" name="sole" displayName="@string/slot_sole" supportedTypes="SHORT_TEXT" x="130" y="172" width="100" height="54">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.SoleService"
           primaryProviderType="SHORT_TEXT"
@@ -139,7 +139,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="3" name="luna" displayName="@string/slot_luna" supportedTypes="SHORT_TEXT" x="225" y="150" width="100" height="54">
+    <ComplicationSlot slotId="3" name="luna" displayName="@string/slot_luna" supportedTypes="SHORT_TEXT" x="225" y="172" width="100" height="54">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.LunaService"
           primaryProviderType="SHORT_TEXT"
@@ -164,7 +164,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="4" name="luna_orari" displayName="@string/slot_luna_orari" supportedTypes="SHORT_TEXT" x="320" y="150" width="100" height="54">
+    <ComplicationSlot slotId="4" name="luna_orari" displayName="@string/slot_luna_orari" supportedTypes="SHORT_TEXT" x="320" y="172" width="100" height="54">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.LunaOrariService"
           primaryProviderType="SHORT_TEXT"
@@ -189,7 +189,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="5" name="vento" displayName="@string/slot_vento" supportedTypes="SHORT_TEXT" x="70" y="305" width="140" height="80">
+    <ComplicationSlot slotId="5" name="vento" displayName="@string/slot_vento" supportedTypes="SHORT_TEXT" x="70" y="302" width="140" height="80">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.VentoService"
           primaryProviderType="SHORT_TEXT"
@@ -214,7 +214,7 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="6" name="onda" displayName="@string/slot_onda" supportedTypes="SHORT_TEXT" x="240" y="305" width="140" height="80">
+    <ComplicationSlot slotId="6" name="onda" displayName="@string/slot_onda" supportedTypes="SHORT_TEXT" x="240" y="302" width="140" height="80">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.OndaService"
           primaryProviderType="SHORT_TEXT"
