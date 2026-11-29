@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="watch_face_name">Mareggio Face</string>
+    <string name="watch_face_name">Mareggio Curva</string>
     <string name="slot_marea">Marea</string>
     <string name="slot_meteo">Meteo</string>
     <string name="slot_sole">Sole</string>
@@ -8,4 +8,5 @@
     <string name="slot_luna_orari">Orari luna</string>
     <string name="slot_vento">Vento</string>
     <string name="slot_onda">Onda</string>
+    <string name="slot_curva">Curva marea</string>
 </resources>

@@ -7,11 +7,11 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "it.mareggio.face"
+        applicationId = "it.mareggio.curva"
         minSdk = 33
         targetSdk = 34
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 1
+        versionName = "2.0"
     }
 
     signingConfigs {
