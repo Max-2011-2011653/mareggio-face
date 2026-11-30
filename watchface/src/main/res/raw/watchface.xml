@@ -215,16 +215,16 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="PHOTO_IMAGE SHORT_TEXT" x="45" y="226" width="360" height="104">
+    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="SMALL_IMAGE SHORT_TEXT" x="45" y="226" width="360" height="104">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.CurvaService"
-          primaryProviderType="PHOTO_IMAGE"
+          primaryProviderType="SMALL_IMAGE"
           defaultSystemProvider="WATCH_BATTERY"
           defaultSystemProviderType="SHORT_TEXT" />
       <BoundingBox x="0" y="0" width="360" height="104" />
-      <Complication type="PHOTO_IMAGE">
+      <Complication type="SMALL_IMAGE">
         <PartImage x="0" y="0" width="360" height="104">
-          <Image source="[COMPLICATION.PHOTO_IMAGE]" />
+          <Image source="[COMPLICATION.SMALL_IMAGE]" />
         </PartImage>
       </Complication>
       <Complication type="SHORT_TEXT">
