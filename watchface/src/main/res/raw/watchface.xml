@@ -11,6 +11,12 @@
       </Ellipse>
     </PartDraw>
 
+    <PartDraw x="0" y="0" width="450" height="450">
+      <Rectangle x="45" y="226" width="360" height="104">
+        <Stroke color="#ff1d5a70" thickness="1" />
+      </Rectangle>
+    </PartDraw>
+
     <PartText x="0" y="40" width="450" height="40">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
@@ -215,13 +221,18 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="SMALL_IMAGE SHORT_TEXT" x="45" y="226" width="360" height="104">
+    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="PHOTO_IMAGE SMALL_IMAGE SHORT_TEXT" x="45" y="226" width="360" height="104">
       <DefaultProviderPolicy
           primaryProvider="it.mareggio/it.mareggio.CurvaService"
-          primaryProviderType="SMALL_IMAGE"
+          primaryProviderType="PHOTO_IMAGE"
           defaultSystemProvider="WATCH_BATTERY"
           defaultSystemProviderType="SHORT_TEXT" />
       <BoundingBox x="0" y="0" width="360" height="104" />
+      <Complication type="PHOTO_IMAGE">
+        <PartImage x="0" y="0" width="360" height="104">
+          <Image source="[COMPLICATION.PHOTO_IMAGE]" />
+        </PartImage>
+      </Complication>
       <Complication type="SMALL_IMAGE">
         <PartImage x="0" y="0" width="360" height="104">
           <Image source="[COMPLICATION.SMALL_IMAGE]" />
