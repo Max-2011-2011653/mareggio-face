@@ -11,12 +11,6 @@
       </Ellipse>
     </PartDraw>
 
-    <PartDraw x="0" y="0" width="450" height="450">
-      <Rectangle x="45" y="226" width="360" height="104">
-        <Stroke color="#ff1d5a70" thickness="1" />
-      </Rectangle>
-    </PartDraw>
-
     <PartText x="0" y="40" width="450" height="40">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
@@ -221,28 +215,38 @@
       </Complication>
     </ComplicationSlot>
 
-    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="PHOTO_IMAGE SHORT_TEXT" x="45" y="226" width="360" height="104">
+    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="SHORT_TEXT" x="45" y="232" width="360" height="92">
       <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.CurvaService"
-          primaryProviderType="PHOTO_IMAGE"
+          primaryProvider="it.mareggio/it.mareggio.CurvaTestoService"
+          primaryProviderType="SHORT_TEXT"
           defaultSystemProvider="WATCH_BATTERY"
           defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="360" height="104" />
-      <Complication type="PHOTO_IMAGE">
-        <PartImage x="0" y="0" width="360" height="104">
-          <Image source="[COMPLICATION.PHOTO_IMAGE]" />
-        </PartImage>
-      </Complication>
+      <BoundingBox x="0" y="0" width="360" height="92" />
       <Complication type="SHORT_TEXT">
-        <PartText x="0" y="30" width="360" height="44">
+        <PartText x="0" y="6" width="360" height="54">
           <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="30" color="#ffffb703">
+            <Font family="SYNC_TO_DEVICE" size="46" color="#ffffb703">
               <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+            </Font>
+          </Text>
+        </PartText>
+        <PartText x="0" y="60" width="360" height="28">
+          <Text align="CENTER">
+            <Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
             </Font>
           </Text>
         </PartText>
       </Complication>
     </ComplicationSlot>
+
+    <PartText x="165" y="410" width="120" height="30">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="20" color="#ff9be564">
+          <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
 
   </Scene>
 </WatchFace>
