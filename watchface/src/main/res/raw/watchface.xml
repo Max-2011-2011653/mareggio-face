@@ -37,7 +37,7 @@
     <PartText x="55" y="116" width="80" height="34">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
-          <Template>%d<Parameter expression="[HR]" /></Template>
+          <Template>%d<Parameter expression="[HEART_RATE]" /></Template>
         </Font>
       </Text>
     </PartText>
