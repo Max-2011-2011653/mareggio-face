@@ -52,14 +52,14 @@
     <PartText x="315" y="116" width="80" height="34">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
-          <Template>%.2f<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
+          <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
         </Font>
       </Text>
     </PartText>
     <PartText x="280" y="148" width="150" height="22">
       <Text align="CENTER">
         <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-          <Template>km · %d passi<Parameter expression="[STEP_COUNT]" /></Template>
+          <Template>passi · %.2f km<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
         </Font>
       </Text>
     </PartText>

@@ -10,8 +10,8 @@ android {
         applicationId = "it.mareggio.curva"
         minSdk = 33
         targetSdk = 34
-        versionCode = 6
-        versionName = "2.5"
+        versionCode = 7
+        versionName = "2.6"
     }
 
     signingConfigs {
