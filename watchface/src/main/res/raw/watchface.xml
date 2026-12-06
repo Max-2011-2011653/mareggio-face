@@ -1,252 +1,263 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WatchFace width="450" height="450">
-  <Metadata key="CLOCK_TYPE" value="DIGITAL" />
-  <Metadata key="PREVIEW_TIME" value="10:09:00" />
+<Metadata key="CLOCK_TYPE" value="DIGITAL" />
+<Metadata key="PREVIEW_TIME" value="10:09:00" />
 
-  <Scene backgroundColor="#ff0a1a22">
+<Scene backgroundColor="#ff0a1a22">
 
-    <PartDraw x="0" y="0" width="450" height="450">
-      <Ellipse x="6" y="6" width="438" height="438">
-        <Stroke color="#ff1d3a47" thickness="3" />
-      </Ellipse>
-    </PartDraw>
+<PartDraw x="0" y="0" width="450" height="450">
+<Ellipse x="6" y="6" width="438" height="438">
+<Stroke color="#ff1d3a47" thickness="3" />
+</Ellipse>
+</PartDraw>
 
-    <PartText x="0" y="40" width="450" height="40">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
-          <Template>%s %d %s<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /><Parameter expression="[MONTH_S]" /></Template>
-        </Font>
-      </Text>
-    </PartText>
+<PartText x="0" y="40" width="450" height="40">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
+<Template>%s %d %s<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /><Parameter expression="[MONTH_S]" /></Template>
+</Font>
+</Text>
+</PartText>
 
-    <DigitalClock x="0" y="84" width="450" height="76">
-      <TimeText x="0" y="0" width="450" height="76" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="58" color="#ffffffff" />
-      </TimeText>
-    </DigitalClock>
+<DigitalClock x="0" y="84" width="450" height="76">
+<TimeText x="0" y="0" width="450" height="76" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="58" color="#ffffffff" />
+</TimeText>
+</DigitalClock>
 
-    <PartDraw x="0" y="0" width="450" height="450">
-      <Ellipse x="87" y="98" width="16" height="16">
-        <Fill color="#ffff4d6d" />
-      </Ellipse>
-      <Ellipse x="347" y="98" width="16" height="16">
-        <Fill color="#ff5eead4" />
-      </Ellipse>
-    </PartDraw>
+<PartImage x="81" y="88" width="28" height="28"><Image resource="icon_heart" /></PartImage>
 
-    <PartText x="55" y="116" width="80" height="34">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
-          <Template>%d<Parameter expression="[HEART_RATE]" /></Template>
-        </Font>
-      </Text>
-    </PartText>
-    <PartText x="55" y="148" width="80" height="22">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-          <Template>bpm</Template>
-        </Font>
-      </Text>
-    </PartText>
+<PartImage x="341" y="88" width="28" height="28"><Image resource="icon_steps" /></PartImage>
 
-    <PartText x="315" y="116" width="80" height="34">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
-          <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
-        </Font>
-      </Text>
-    </PartText>
-    <PartText x="280" y="148" width="150" height="22">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-          <Template>passi · %.2f km<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
-        </Font>
-      </Text>
-    </PartText>
+<PartImage x="70" y="232" width="30" height="30"><Image resource="icon_sun" /></PartImage>
 
+<PartImage x="316" y="236" width="26" height="26"><Image resource="icon_moon" /></PartImage>
 
-    <ComplicationSlot slotId="1" name="meteo" displayName="@string/slot_meteo" supportedTypes="SHORT_TEXT" x="35" y="172" width="100" height="54">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.MeteoService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="100" height="54" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="100" height="30">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="24" color="#ffffffff">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="30" width="100" height="24">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartImage x="76" y="346" width="44" height="44"><Image resource="icon_wind" /></PartImage>
 
-    <ComplicationSlot slotId="2" name="sole" displayName="@string/slot_sole" supportedTypes="SHORT_TEXT" x="130" y="172" width="100" height="54">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.SoleService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="100" height="54" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="100" height="28">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#fff2c94c">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="28" width="100" height="26">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#fff2c94c">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartImage x="330" y="346" width="44" height="44"><Image resource="icon_wave" /></PartImage>
 
-    <ComplicationSlot slotId="3" name="luna" displayName="@string/slot_luna" supportedTypes="SHORT_TEXT" x="225" y="172" width="100" height="54">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.LunaService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="100" height="54" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="100" height="30">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="24" color="#ffe8dfc0">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="30" width="100" height="24">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartText x="55" y="116" width="80" height="34">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
+<Template>%d<Parameter expression="[HEART_RATE]" /></Template>
+</Font>
+</Text>
+</PartText>
 
-    <ComplicationSlot slotId="4" name="luna_orari" displayName="@string/slot_luna_orari" supportedTypes="SHORT_TEXT" x="320" y="172" width="100" height="54">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.LunaOrariService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="100" height="54" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="100" height="28">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#ffe8dfc0">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="28" width="100" height="26">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#ffe8dfc0">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartText x="55" y="148" width="80" height="22">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
+<Template>bpm</Template>
+</Font>
+</Text>
+</PartText>
 
-    <ComplicationSlot slotId="5" name="vento" displayName="@string/slot_vento" supportedTypes="SHORT_TEXT" x="70" y="330" width="140" height="80">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.VentoService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="140" height="80" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="140" height="48">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="38" color="#ff9be564">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="48" width="140" height="30">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#ff8fb3c2">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartText x="315" y="116" width="80" height="34">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#ffffffff">
+<Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
+</Font>
+</Text>
+</PartText>
 
-    <ComplicationSlot slotId="6" name="onda" displayName="@string/slot_onda" supportedTypes="SHORT_TEXT" x="240" y="330" width="140" height="80">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.OndaService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="140" height="80" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="0" width="140" height="48">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="38" color="#ff4fc3e6">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="48" width="140" height="30">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="20" color="#ff8fb3c2">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<PartText x="280" y="148" width="150" height="22">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
+<Template>passi · %.2f km<Parameter expression="[STEP_COUNT] * 0.00075" /></Template>
+</Font>
+</Text>
+</PartText>
 
-    <ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="SHORT_TEXT" x="45" y="232" width="360" height="92">
-      <DefaultProviderPolicy
-          primaryProvider="it.mareggio/it.mareggio.CurvaTestoService"
-          primaryProviderType="SHORT_TEXT"
-          defaultSystemProvider="WATCH_BATTERY"
-          defaultSystemProviderType="SHORT_TEXT" />
-      <BoundingBox x="0" y="0" width="360" height="92" />
-      <Complication type="SHORT_TEXT">
-        <PartText x="0" y="6" width="360" height="54">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="46" color="#ffffb703">
-              <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-        <PartText x="0" y="60" width="360" height="28">
-          <Text align="CENTER">
-            <Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
-              <Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
-            </Font>
-          </Text>
-        </PartText>
-      </Complication>
-    </ComplicationSlot>
+<ComplicationSlot slotId="1" name="meteo" displayName="@string/slot_meteo" supportedTypes="SHORT_TEXT" x="150" y="172" width="150" height="56">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.MeteoService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="150" height="56" />
+<Complication type="SHORT_TEXT">
+<Group x="0" y="0" width="150" height="56">
+<Condition>
+<Expressions>
+<Expression name="c_sereno"><![CDATA[[COMPLICATION.TITLE] == "SERENO"]]></Expression>
+<Expression name="c_variabile"><![CDATA[[COMPLICATION.TITLE] == "VARIABILE"]]></Expression>
+<Expression name="c_nuvoloso"><![CDATA[[COMPLICATION.TITLE] == "COPERTO" || [COMPLICATION.TITLE] == "NUVOLOSO"]]></Expression>
+<Expression name="c_nebbia"><![CDATA[[COMPLICATION.TITLE] == "NEBBIA"]]></Expression>
+<Expression name="c_pioggia"><![CDATA[[COMPLICATION.TITLE] == "PIOGGIA" || [COMPLICATION.TITLE] == "PIOGGERELLA"]]></Expression>
+<Expression name="c_neve"><![CDATA[[COMPLICATION.TITLE] == "NEVE"]]></Expression>
+<Expression name="c_temporale"><![CDATA[[COMPLICATION.TITLE] == "TEMPORALE"]]></Expression>
+</Expressions>
+<Compare expression="c_sereno"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_sereno" /></PartImage></Compare>
+<Compare expression="c_variabile"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_variabile" /></PartImage></Compare>
+<Compare expression="c_nuvoloso"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_nuvoloso" /></PartImage></Compare>
+<Compare expression="c_nebbia"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_nebbia" /></PartImage></Compare>
+<Compare expression="c_pioggia"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_pioggia" /></PartImage></Compare>
+<Compare expression="c_neve"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_neve" /></PartImage></Compare>
+<Compare expression="c_temporale"><PartImage x="0" y="0" width="38" height="38"><Image resource="meteo_temporale" /></PartImage></Compare>
+</Condition>
+</Group>
+<PartText x="44" y="0" width="106" height="36">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="30" color="#ffffffff">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="0" y="36" width="150" height="20">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="15" color="#ff8fb3c2">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
 
-    <PartText x="165" y="410" width="120" height="30">
-      <Text align="CENTER">
-        <Font family="SYNC_TO_DEVICE" size="20" color="#ff9be564">
-          <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
-        </Font>
-      </Text>
-    </PartText>
+<ComplicationSlot slotId="2" name="sole" displayName="@string/slot_sole" supportedTypes="SHORT_TEXT" x="30" y="266" width="110" height="60">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.SoleService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="110" height="60" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="110" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#fff2c94c">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="0" y="30" width="110" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#fff2c94c">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
 
-  </Scene>
+<ComplicationSlot slotId="3" name="luna" displayName="@string/slot_luna" supportedTypes="SHORT_TEXT" x="346" y="234" width="70" height="30">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.LunaService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="70" height="30" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="70" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="24" color="#ffe8dfc0">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<ComplicationSlot slotId="4" name="luna_orari" displayName="@string/slot_luna_orari" supportedTypes="SHORT_TEXT" x="310" y="266" width="110" height="60">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.LunaOrariService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="110" height="60" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="110" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#ffe8dfc0">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="0" y="30" width="110" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="22" color="#ffe8dfc0">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<ComplicationSlot slotId="5" name="vento" displayName="@string/slot_vento" supportedTypes="SHORT_TEXT" x="124" y="336" width="100" height="66">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.VentoService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="100" height="66" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="100" height="40">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="34" color="#ff9be564">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="0" y="40" width="100" height="26">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<ComplicationSlot slotId="6" name="onda" displayName="@string/slot_onda" supportedTypes="SHORT_TEXT" x="226" y="336" width="100" height="66">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.OndaService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="100" height="66" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="100" height="40">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="34" color="#ff4fc3e6">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="0" y="40" width="100" height="26">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<ComplicationSlot slotId="7" name="curva" displayName="@string/slot_curva" supportedTypes="SHORT_TEXT" x="140" y="232" width="170" height="96">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.CurvaTestoService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="170" height="96" />
+<Complication type="SHORT_TEXT">
+<Group x="0" y="0" width="170" height="96">
+<Condition>
+<Expressions>
+<Expression name="m_alta"><![CDATA[[COMPLICATION.TITLE] == "PROSSIMA ALTA"]]></Expression>
+<Expression name="m_bassa"><![CDATA[[COMPLICATION.TITLE] == "PROSSIMA BASSA"]]></Expression>
+</Expressions>
+<Compare expression="m_alta"><PartText x="0" y="4" width="170" height="56">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="40" color="#ffffb703">
+<Template>↑ %s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText></Compare>
+<Compare expression="m_bassa"><PartText x="0" y="4" width="170" height="56">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="40" color="#ff00d8f0">
+<Template>↓ %s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText></Compare>
+<Default><PartText x="0" y="4" width="170" height="56">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="40" color="#ffffffff">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText></Default>
+</Condition>
+</Group>
+<PartText x="0" y="62" width="170" height="28">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="18" color="#ff8fb3c2">
+<Template>%s<Parameter expression="[COMPLICATION.TITLE]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<PartText x="165" y="408" width="120" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="20" color="#ff9be564">
+<Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+</Font>
+</Text>
+</PartText>
+
+</Scene>
 </WatchFace>
