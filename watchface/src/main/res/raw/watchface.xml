@@ -61,13 +61,27 @@
 </Text>
 </PartText>
 
-<PartText x="280" y="148" width="150" height="22">
+<Group x="280" y="148" width="150" height="22">
+<Condition>
+<Expressions>
+<Expression name="km_pad"><![CDATA[floor([STEP_COUNT] * 3 / 40) % 100 < 10]]></Expression>
+</Expressions>
+<Compare expression="km_pad"><PartText x="0" y="0" width="150" height="22">
 <Text align="CENTER">
 <Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
-<Template>passi · %.2f km<Parameter expression="[STEP_COUNT] * 0.75 / 1000" /></Template>
+<Template>passi · %d,0%d km<Parameter expression="floor([STEP_COUNT] * 3 / 4000)" /><Parameter expression="floor([STEP_COUNT] * 3 / 40) % 100" /></Template>
 </Font>
 </Text>
-</PartText>
+</PartText></Compare>
+<Default><PartText x="0" y="0" width="150" height="22">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="13" color="#ff8fb3c2">
+<Template>passi · %d,%d km<Parameter expression="floor([STEP_COUNT] * 3 / 4000)" /><Parameter expression="floor([STEP_COUNT] * 3 / 40) % 100" /></Template>
+</Font>
+</Text>
+</PartText></Default>
+</Condition>
+</Group>
 
 <ComplicationSlot slotId="1" name="meteo" displayName="@string/slot_meteo" supportedTypes="SHORT_TEXT" x="150" y="172" width="150" height="56">
 <DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.MeteoService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
