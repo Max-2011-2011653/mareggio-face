@@ -309,7 +309,21 @@
 </Complication>
 </ComplicationSlot>
 
-<PartText x="165" y="408" width="120" height="30">
+<ComplicationSlot slotId="8" name="quota" displayName="@string/slot_quota" supportedTypes="SHORT_TEXT" x="225" y="408" width="90" height="30">
+<DefaultProviderPolicy primaryProvider="it.mareggio/it.mareggio.QuotaService" primaryProviderType="SHORT_TEXT" defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+<BoundingBox x="0" y="0" width="90" height="30" />
+<Complication type="SHORT_TEXT">
+<PartText x="0" y="0" width="90" height="30">
+<Text align="CENTER">
+<Font family="SYNC_TO_DEVICE" size="20" color="#ffb8d4e0">
+<Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+</Font>
+</Text>
+</PartText>
+</Complication>
+</ComplicationSlot>
+
+<PartText x="135" y="408" width="90" height="30">
 <Text align="CENTER">
 <Font family="SYNC_TO_DEVICE" size="20" color="#ff9be564">
 <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>

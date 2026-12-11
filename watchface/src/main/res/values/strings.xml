@@ -8,5 +8,6 @@
     <string name="slot_luna_orari">Orari luna</string>
     <string name="slot_vento">Vento</string>
     <string name="slot_onda">Onda</string>
+    <string name="slot_quota">Quota</string>
     <string name="slot_curva">Curva marea</string>
 </resources>
